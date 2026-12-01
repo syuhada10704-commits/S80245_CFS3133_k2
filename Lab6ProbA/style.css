@@ -1,0 +1,29 @@
+/* Page */
+body { font-family: Arial, sans-serif; background: #f2f4f7; max-width: 800px; margin: 0 auto; padding: 10px; }
+
+/* Header banner */
+header { background: #1b4f72; color: white; padding: 12px 18px; border-radius: 6px; }
+header h1 { margin: 0 0 4px; font-size: 22px; }
+header p { margin: 0; font-size: 13px; }
+
+/* Content sections as white cards */
+section { background: white; border: 1px solid #ddd; border-radius: 6px; padding: 12px; margin-top: 10px; }
+
+/* Buttons with hover effect */
+button { padding: 8px 14px; background: #2980b9; color: white; border: none; border-radius: 4px; cursor: pointer; }
+button:hover { background: #1b4f72; }
+
+/* Images with fixed size */
+.arena { display: flex; justify-content: center; align-items: center; gap: 30px; text-align: center; }
+img { width: 120px; height: 120px; }
+
+/* Result text */
+#result { font-size: 20px; font-weight: bold; }
+
+/* History table */
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #999; padding: 6px; text-align: center; }
+th { background: #1b4f72; color: white; }
+
+/* Footer */
+footer { text-align: center; color: #666; font-size: 13px; margin-top: 10px; }
