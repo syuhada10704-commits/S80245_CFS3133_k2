@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edinburgh Chronicles - Travel Guide</title>
+    <!-- Link to External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Social Media Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+
+    <!-- 3. Side Navigation -->
+    <nav class="sidenav">
+        <a href="#home">Home</a>
+        <a href="#newsletter">Join</a>
+        <a href="#gallery">Sights</a>
+        <a href="#about">Guide</a>
+        <a href="#faq">FAQs</a>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <div class="main-content">
+
+        <!-- 1. Transparent Image Text (Hero Section) -->
+        <section id="home" class="hero-section">
+            <div class="transparent-text-box">
+                <h1>Discover Historic Edinburgh</h1>
+                <p>Cobblestone closes, medieval castles, and misty Highland views.</p>
+            </div>
+        </section>
+
+        <!-- 2. Form on Image -->
+        <section id="newsletter" class="form-bg-section">
+            <form class="overlay-form" onsubmit="event.preventDefault(); alert('Welcome to the Edinburgh Travel Club!');">
+                <h2>Edinburgh Insider</h2>
+                <p>Sign up for hidden Old Town walking routes and festival tips.</p>
+                
+                <label for="email"><b>Email</b></label>
+                <input type="email" placeholder="Enter your email" name="email" required>
+
+                <label for="psw"><b>Password</b></label>
+                <input type="password" placeholder="Create a password" name="psw" required>
+
+                <button type="submit" class="btn">Join the Club</button>
+            </form>
+        </section>
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="gallery" class="container">
+            <h2 class="section-title">Iconic Edinburgh Landmarks</h2>
+            <div class="slideshow-container">
+                <div class="mySlides fade">
+                    <img src="edinburgh-castle.jpg" alt="Edinburgh Castle">
+                    <div class="caption-text">Edinburgh Castle</div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="oldtown.png" alt="Sightseeing: Old Town & The Royal Mile">
+                    <div class="caption-text">Old Town the district of the Scottish capital</div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="museum.jpg" alt="National Museum of Scotland">
+                    <div class="caption-text">Regarded as one of the UK's most popular museums outside London</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Profile Card & 6. Progress Bar -->
+        <section id="about" class="container flex-row">
+            <!-- Profile Card -->
+            <div class="profile-card">
+                <img src="callum.jpg" alt="Syuhada Alias">
+                <h3>Syuhada Alias</h3>
+                <p class="title">Edinburgh Historian & Tour Guide</p>
+                <p>Sharing the hidden vaults, Royal Mile stories, and best coffee spots in Scotland's capital.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+                <p><button class="contact-btn">Book a Walking Tour</button></p>
+            </div>
+
+            <!-- 6. Progress Bar Section -->
+            <div class="progress-section">
+                <h3>Edinburgh Bucket List Progress</h3>
+                <p>Exploring all 50 historic closes and landmarks across the city (42/50 completed):</p>
+                <div class="progress-container">
+                    <div class="progress-bar" id="travelProgressBar">0%</div>
+                </div>
+                <button class="btn small-btn" onclick="animateProgressBar()">Replay Progress</button>
+            </div>
+        </section>
+
+        <!-- 7. Collapsible Section (FAQs) -->
+        <section id="faq" class="container">
+            <h2 class="section-title">Edinburgh Travel FAQs</h2>
+            
+            <button type="button" class="collapsible">When is the best time to visit Edinburgh?</button>
+            <div class="collapsible-content">
+                <p>August is famous for the Edinburgh Fringe Festival, while May, September, and December (for the Christmas Markets) offer great atmosphere with slightly smaller crowds.</p>
+            </div>
+
+            <button type="button" class="collapsible">Is the National Museum of Scotland free to visit?</button>
+            <div class="collapsible-content">
+                <p>Yes, general admission to the National Museum of Scotland is completely free, though select special exhibitions charge a fee. It is open daily from 10:00 AM to 5:00 PM on Chambers Street and features Scottish history, natural world galleries, Dolly the Sheep, and a scenic rooftop terrace.</p>
+            </div>
+
+            <button type="button" class="collapsible">What should I pack for Scottish weather?</button>
+            <div class="collapsible-content">
+                <p>Layers and a waterproof jacket are essential year-round, along with sturdy, comfortable walking shoes for the steep cobbled streets of the Old Town.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Link to External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
