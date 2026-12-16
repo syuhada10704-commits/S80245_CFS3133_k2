@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | FutureTech Solutions</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- ==================== NAVIGATION BAR ==================== -->
+    <nav class="navbar navbar-expand navbar-dark bg-brand-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <svg width="32" height="32" viewBox="0 0 32 32" class="me-2" fill="none">
+                    <rect width="32" height="32" rx="6" fill="#00b4d8"/>
+                    <path d="M9 10H23V13H13V15H21V18H13V23H9V10Z" fill="#0a192f"/>
+                </svg>
+                FutureTech Solutions
+            </a>
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==================== PAGE HEADER ==================== -->
+    <header class="bg-light py-5 border-bottom">
+        <div class="container">
+            <h1 class="fw-bold">Our IT Consulting Services</h1>
+            <p class="lead text-muted mb-0">End-to-end technical solutions engineered for scalability and reliability.</p>
+        </div>
+    </header>
+
+        <!-- ==================== SERVICES GRID ==================== -->
+    <main class="container my-5">
+        <div class="row g-4">
+            <!-- Service 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm feature-card">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-primary text-white align-self-start mb-2">Strategy</span>
+                        <h4 class="card-title fw-bold">IT Strategy & Planning</h4>
+                        <p class="card-text text-muted flex-grow-1">Digital transformation roadmaps, software architecture reviews, and IT budget optimization.</p>
+                        <a href="contact.html?service=strategy" class="btn btn-outline-primary mt-3">Request Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm feature-card">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-primary text-white align-self-start mb-2">Infrastructure</span>
+                        <h4 class="card-title fw-bold">Cloud Computing</h4>
+                        <p class="card-text text-muted flex-grow-1">AWS, Azure, and Google Cloud migration, serverless deployment, and cost-efficiency tuning.</p>
+                        <a href="contact.html?service=cloud" class="btn btn-outline-primary mt-3">Request Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm feature-card">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-primary text-white align-self-start mb-2">Security</span>
+                        <h4 class="card-title fw-bold">Cybersecurity Consulting</h4>
+                        <p class="card-text text-muted flex-grow-1">Penetration testing, network hardening, ISO/GDPR compliance readiness, and incident response.</p>
+                        <a href="contact.html?service=security" class="btn btn-outline-primary mt-3">Request Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm feature-card">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-primary text-white align-self-start mb-2">Engineering</span>
+                        <h4 class="card-title fw-bold">Custom Software Development</h4>
+                        <p class="card-text text-muted flex-grow-1">Full-stack web applications, API integrations, and legacy system modernization.</p>
+                        <a href="contact.html?service=software" class="btn btn-outline-primary mt-3">Request Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm feature-card">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-primary text-white align-self-start mb-2">Analytics</span>
+                        <h4 class="card-title fw-bold">Data & AI Integration</h4>
+                        <p class="card-text text-muted flex-grow-1">Data warehousing, business intelligence dashboards, and workflow automation tools.</p>
+                        <a href="contact.html?service=strategy" class="btn btn-outline-primary mt-3">Request Quote</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm feature-card">
+                    <div class="card-body d-flex flex-column">
+                        <span class="badge bg-primary text-white align-self-start mb-2">Operations</span>
+                        <h4 class="card-title fw-bold">Managed IT Support</h4>
+                        <p class="card-text text-muted flex-grow-1">24/7 proactive server monitoring, automated backups, and priority technical support.</p>
+                        <a href="contact.html?service=support" class="btn btn-outline-primary mt-3">Request Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <!-- ==================== INTERACTIVE QUOTE MODAL ==================== -->
+    <div class="modal fade" id="quoteModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-brand-dark text-white">
+                    <h5 class="modal-title">Request Consultation</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form action="contact.html">
+                        <div class="mb-3">
+                            <label for="selectedService" class="form-label fw-semibold">Selected Service</label>
+                            <input type="text" class="form-control" id="selectedService" readonly>
+                        </div>
+                        <div class="mb-3">
+                            <label for="modalEmail" class="form-label fw-semibold">Work Email</label>
+                            <input type="email" class="form-control" id="modalEmail" placeholder="you@company.com" required>
+                        </div>
+                        <button type="submit" class="btn btn-accent w-100">Continue to Full Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-brand-dark text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-1 fw-semibold">FutureTech Solutions</p>
+            <small class="text-white-50">&copy; 2026 FutureTech Solutions. All Rights Reserved.</small>
+        </div>
+    </footer>
+
+    <script src="bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
