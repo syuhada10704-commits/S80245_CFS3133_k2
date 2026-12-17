@@ -1,0 +1,139 @@
+/* General page settings and smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Fixed side navigation on the left */
+.sidenav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 150px;
+    padding-top: 20px;
+    background: #1b4332;
+}
+
+.sidenav a {
+    display: block;
+    padding: 12px 16px;
+    color: white;
+    text-decoration: none;
+}
+
+/* Hover (and keyboard focus) effect */
+.sidenav a:hover,
+.sidenav a:focus {
+    background: #4caf50;
+    color: black;
+}
+
+/* Keep the content clear of the side navigation */
+main {
+    margin-left: 150px;
+}
+
+section {
+    padding: 0 20px 20px;
+}
+
+/* Banner: the title is positioned on top of the image */
+.banner {
+    position: relative;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    padding: 10px 20px;
+    color: white;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5); /* semi-transparent */
+}
+
+/* Slideshow */
+.slide {
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Progress bar */
+.progress-container {
+    height: 20px;
+    background: #e0e0e0;
+}
+
+.progress-bar {
+    width: 0;
+    height: 100%;
+    background: #4caf50;
+    transition: width 0.3s;
+}
+
+#message {
+    color: #1b4332;
+    font-weight: bold;
+}
+
+#join,
+#reset {
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+#join:disabled {
+    cursor: not-allowed;
+}
+
+/* FAQ collapsible sections */
+.collapsible {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.content {
+    display: none;
+    padding: 10px;
+    background: #f1f1f1;
+}
+
+/* Narrow screens: slimmer side navigation */
+@media (max-width: 600px) {
+    .sidenav {
+        width: 90px;
+    }
+
+    main {
+        margin-left: 90px;
+    }
+
+    .banner-text {
+        width: 80%;
+        box-sizing: border-box;
+        font-size: 1.2rem;
+    }
+}
