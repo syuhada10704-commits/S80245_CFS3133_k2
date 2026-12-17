@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!-- Errors found (line numbers refer to the given code in the lab sheet)
+    Error 1 (Line 8): .banner used position: static, so the title was not placed on the image. Changed to relative.
+    Error 2 (Line 12): rgb() gave a solid background. Changed to rgba() with 0.5 opacity.
+    Error 3 (Line 39): Class name "slides" does not exist. Changed to "slide".
+    Error 4 (Line 45): slides[slideIndex] was off by one. Changed to slides[slideIndex - 1].
+    Error 5 (Line 46): setTimeout(showSlides(), 3000) called the function at once. Changed to setTimeout(showSlides, 3000).
+    Error 6 (Line 51): ID "Join" has the wrong capital letter. Changed to "join".
+    Error 7 (Line 52): progress <= 100 allowed 110%. Changed to progress < 100.
+    Error 8 (Line 54): The width had no unit. Added "%".
+    Error 9 (Line 58): querySelector("collapsible") was missing the dot. Changed to ".collapsible".
+    Error 10 (Line 61): "=" assigned a value instead of comparing. Changed to "===".
+    -->
+
+    <!-- Side navigation (fixed on the left) -->
+    <nav class="sidenav" aria-label="Page sections">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#progress">Register</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <main>
+        <!-- Banner with transparent text on the image -->
+        <header class="banner" id="home">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </header>
+
+        <!-- Automatic slideshow -->
+        <section id="gallery">
+            <h2>Event Photos</h2>
+            <div class="slide"><img src="treeplant.png" alt="Tree planting"></div>
+            <div class="slide"><img src="beachclean.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="recyc.jpg" alt="Recycling booth"></div>
+        </section>
+
+        <!-- Progress bar with percentage, message, Join and Reset buttons -->
+        <section id="progress">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+            <p id="percent">0%</p>
+            <p id="message" aria-live="polite"></p>
+            <button type="button" id="join">Join as Volunteer</button>
+            <button type="button" id="reset">Reset</button>
+        </section>
+
+        <!-- FAQ: each answer opens and closes independently -->
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button" class="collapsible">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+
+            <button type="button" class="collapsible">What should I bring?</button>
+            <div class="content"><p>Bring a water bottle, a hat and comfortable shoes.</p></div>
+
+            <button type="button" class="collapsible">Is there a registration fee?</button>
+            <div class="content"><p>No, joining is free.</p></div>
+        </section>
+    </main>
+
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
