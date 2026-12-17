@@ -1,0 +1,99 @@
+/* Theme colours and fonts */
+:root {
+  --bs-primary: #6D28D9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: "Inter", Arial, sans-serif;
+}
+
+/* Heading font */
+h1, h2, h3, .navbar-brand {
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+/* Paragraph spacing */
+p {
+  line-height: 1.6;
+}
+
+/* Keep sections clear of the sticky navbar */
+header, section {
+  scroll-margin-top: 60px;
+}
+
+/* Navigation bar and current link */
+.navbar {
+  background-color: #6D28D9;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.navbar-dark .navbar-nav .nav-link.active {
+  color: #FBBF24;
+  border-bottom: 2px solid #FBBF24;
+}
+
+/* Header background */
+.hero {
+  background-image: linear-gradient(135deg, #1E1B4B, #6D28D9);
+  background-size: cover;
+  color: #fff;
+}
+
+/* Buttons */
+.btn-primary {
+  --bs-btn-color: #1E1B4B;
+  --bs-btn-bg: #FBBF24;
+  --bs-btn-border-color: #FBBF24;
+  --bs-btn-hover-color: #1E1B4B;
+  --bs-btn-hover-bg: #F59E0B;
+  --bs-btn-hover-border-color: #F59E0B;
+  --bs-btn-active-color: #1E1B4B;
+  --bs-btn-active-bg: #F59E0B;
+  --bs-btn-active-border-color: #F59E0B;
+}
+
+/* Product cards lift on hover */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Product picture areas */
+.picture {
+  height: 160px;
+}
+
+.picture-1 {
+  background-image: linear-gradient(135deg, #C4B5FD, #6D28D9);
+}
+
+.picture-2 {
+  background-image: linear-gradient(135deg, #FBBF24, #6D28D9);
+}
+
+.picture-3 {
+  background-image: linear-gradient(135deg, #A5B4FC, #1E1B4B);
+}
+
+.price {
+  color: var(--bs-primary);
+  font-weight: 600;
+}
+
+/* Footer */
+footer {
+  background-color: #1E1B4B;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
