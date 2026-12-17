@@ -1,0 +1,132 @@
+/* Brand colours and Bootstrap variable overrides */
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-link-color-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: "Inter", Arial, sans-serif;
+}
+
+/* Offset anchor targets so the sticky navbar does not cover them */
+section {
+  scroll-margin-top: 66px;
+}
+
+/* Headings use the brand Google Font */
+h1, h2, h3, .navbar-brand {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Accent underline under section titles */
+.title::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  margin: 8px 0 24px;
+  background-color: var(--brand-accent);
+}
+
+.title-center {
+  text-align: center;
+}
+
+.title-center::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Background colours */
+.bg-resort {
+  background-color: var(--brand);
+}
+
+.bg-resort-dark {
+  background-color: var(--brand-dark);
+  color: #fff;
+}
+
+.bg-resort-dark a {
+  color: #fff;
+}
+
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+/* Current navigation link */
+.navbar .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Own branded button */
+.btn-resort {
+  --bs-btn-color: #0B3C49;
+  --bs-btn-bg: #F2B544;
+  --bs-btn-border-color: #F2B544;
+  --bs-btn-hover-color: #0B3C49;
+  --bs-btn-hover-bg: #E0A12E;
+  --bs-btn-hover-border-color: #E0A12E;
+  --bs-btn-active-color: #0B3C49;
+  --bs-btn-active-bg: #E0A12E;
+  --bs-btn-active-border-color: #E0A12E;
+  font-weight: 600;
+}
+
+/* Hero slides */
+.hero {
+  min-height: 420px;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-1 {
+  background-image: linear-gradient(135deg, #0E7490, #0B3C49);
+}
+
+.hero-2 {
+  background-image: linear-gradient(135deg, #0B3C49, #14808F);
+}
+
+.hero-3 {
+  background-image: linear-gradient(45deg, #0B3C49, #0E7490);
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 420px;
+  padding: 40px 15%;
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.hero-text .btn {
+  text-shadow: none;
+}
+
+/* Room card picture areas */
+.room {
+  height: 160px;
+  background-size: cover;
+}
+
+.room-1 {
+  background-image: linear-gradient(135deg, #8ECAD6, #0E7490);
+}
+
+.room-2 {
+  background-image: linear-gradient(135deg, #F2B544, #0E7490);
+}
+
+.room-3 {
+  background-image: linear-gradient(135deg, #BEE3EA, #0B3C49);
+}
